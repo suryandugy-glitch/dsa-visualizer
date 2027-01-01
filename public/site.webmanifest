@@ -1,0 +1,9 @@
+{
+  "name": "DSA Visualizer by Cellar",
+  "short_name": "DSA Visualizer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [{"src":"./cellar-logo.png","sizes":"192x192","type":"image/png","purpose":"any maskable"}]
+}
